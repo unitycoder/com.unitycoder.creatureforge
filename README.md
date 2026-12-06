@@ -2,6 +2,8 @@
 
 # Creature Forge for Unity
 
+<img width="2553" height="965" alt="image" src="https://github.com/user-attachments/assets/31f4e362-e2f9-4f0f-97cf-6ab7b46ee73b" />
+
 A Spore-style creature editor that runs inside Unity: in the Scene view, at runtime as an in-game customizer, or as a one-click bake to a standalone prefab. It is a C# port of the Creature Forge web tool, so it builds the same SDF body, surface-nets mesh, auto-rig and skin weights, and it uses the same `.json` design format.
 
 Requires **Unity 6 + URP**. The bundled preview shader is URP-only. With Built-in RP, assign your own vertex-colour material.
