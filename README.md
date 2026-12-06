@@ -1,3 +1,5 @@
+<img src="https://img.shields.io/badge/VibeCoded-100%25-green" alt="AI Generated Content"/>
+
 # Creature Forge for Unity
 
 A Spore-style creature editor that runs inside Unity: in the Scene view, at runtime as an in-game customizer, or as a one-click bake to a standalone prefab. It is a C# port of the Creature Forge web tool, so it builds the same SDF body, surface-nets mesh, auto-rig and skin weights, and it uses the same `.json` design format.
