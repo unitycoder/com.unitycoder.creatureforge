@@ -1,0 +1,11 @@
+{
+  "name": "com.unitycoder.creatureforge",
+  "version": "1.0.2",
+  "displayName": "Creature Forge",
+  "description": "Spore-style creature editor: SDF body built around a spine, limbs/eyes/horns/beaks, auto-rig and skinning. Sculpt in the Scene view, customize at runtime, or bake to a standalone rigged prefab with Idle/Walk clips. Requires URP for the bundled vertex-colour shader.",
+  "unity": "6000.0",
+  "keywords": ["creature", "spore", "sdf", "procedural", "character", "rig", "skinning", "editor"],
+  "author": { "name": "unitycoder", "url": "https://github.com/unitycoder" },
+  "documentationUrl": "https://github.com/unitycoder/com.unitycoder.creatureforge#readme",
+  "changelogUrl": "https://github.com/unitycoder/com.unitycoder.creatureforge/blob/main/CHANGELOG.md"
+}

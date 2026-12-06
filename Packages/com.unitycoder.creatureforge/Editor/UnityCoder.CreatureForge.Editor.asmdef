@@ -1,0 +1,18 @@
+{
+    "name": "UnityCoder.CreatureForge.Editor",
+    "rootNamespace": "UnityCoder.CreatureForge.EditorTools",
+    "references": [
+        "UnityCoder.CreatureForge"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
